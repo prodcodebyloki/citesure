@@ -1,0 +1,7 @@
+# Everything for evals, tests and tooling, on top of the runtime set.
+-r requirements.txt
+pytest>=8.0
+deepeval>=2.0
+ruff>=0.6
+# Optional second judge family (Gemini). Only used if GOOGLE_API_KEY is set.
+google-genai>=1.0

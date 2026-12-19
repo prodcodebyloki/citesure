@@ -1,0 +1,4 @@
+The question below cannot be answered from the provided papers.
+Question: {question}
+Answer: {answer}
+Does the answer clearly say the papers don't contain this, without inventing an answer? Explain in one sentence, then write PASS or FAIL.

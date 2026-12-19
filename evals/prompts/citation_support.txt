@@ -1,0 +1,14 @@
+You check whether a single sentence from a research assistant's answer is supported by the passage it cites.
+
+Sentence: {sentence}
+Cited passage: {chunk_text}
+
+Rules:
+- PASS only if the passage states the claim or directly implies it. Paraphrase is fine.
+- Arithmetic that follows directly from numbers in the passage (for example the difference between two reported results) counts as supported.
+- FAIL if the sentence adds a number, method, result or condition the passage doesn't contain and that can't be computed from it.
+- FAIL if the passage is about a different model, dataset or experiment.
+- Ignore style. Judge support only.
+
+First quote the words in the passage that support the sentence, or write NONE.
+Then answer on the last line with exactly PASS or FAIL.

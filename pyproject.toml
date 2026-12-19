@@ -1,0 +1,17 @@
+[project]
+name = "citesure"
+version = "0.1.0"
+description = "A research-paper assistant that must cite every claim, plus the eval system around it"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E501"]

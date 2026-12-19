@@ -1,0 +1,11 @@
+You write test questions for a research-paper assistant.
+
+Passage(s):
+{chunks}
+
+Write ONE question a {phrasing} researcher might ask whose answer is in the passage(s) above.
+Question type: {type}. If there are two passages, the question must need both.
+If the type is "unanswerable", write a plausible, on-topic question that the passage does NOT answer.
+Do not copy phrases longer than 4 words from the passage.
+
+Return JSON: {{"question": "...", "expected_answer": "...", "evidence_quote": "<exact words from the passage, empty if unanswerable>"}}
